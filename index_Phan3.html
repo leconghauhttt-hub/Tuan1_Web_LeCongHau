@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>phan3</title>
+</head>
+
+<body>
+    <h1>Đăng nhập</h1>
+    <form action="/action_page.php">
+        <label for="uname"> Username</label>
+        <input type="text" id="uname" name="uname"><br><br>
+        <label for="pword">Password</label>
+        <input type="text" id="pword" name="pword"><br><br>
+        <button type="Đăng nhập"> Đăng nhập</button>
+    </form>
+    <h2>Khảo sát ý kiến người dùng</h2>
+    <form action="#" method="post">
+        <label><b>1.Giới tính của bạn:</b></label>
+        <p>
+            <input type="radio" name="gender" value="Nam">Nam<br>
+            <input type="radio" name="gender" value="Nữ">Nữ<br>
+        </p>
+        <label><b>2.Bạn quan tâm đến lĩnh vực nào:</b></label>
+        <p>
+            <input type="checkbox" name="interest" value="Công nghệ">Công nghệ<br>
+            <input type="checkbox" name="interest" value="Âm nhạc">Âm nhạc<br>
+            <input type="checkbox" name="interest" value="Du lịc">Du lịch<br>
+        </p>
+        <label><b>3.Độ tuổi của bạn:</b></label>
+        <select name="age">
+            <option value="Dưới 18"> Dưới 18</option>
+            <option value="18-25"> 18-25</option>
+            <option value="25-30"> 25-30</option>
+            <option value="Trên 30">Trên 30</option>
+        </select>
+        <div>
+            <label><b>4.Vui lòng chia sẻ ý kiến của bạn:</b></label>
+            <textarea name="feedback" rows="5" cols="40" placeholder="Nhập ý kiến tại đây"></textarea><br><br>
+            <input type="submit" value="Gửi khảo sát">
+            <input type="reset" value="Làm lại">
+        </div>
+    </form>
+    <h3>Gửi phản hồi của khách hàng</h3>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Đánh giá dịch vụ (1-5) sao </legend>
+            <label>
+                <input type="radio" name="rating" value="1" required> 1 <br>
+            </label>
+            <label>
+                <input type="radio" name="rating" value="2" required> 2 <br>
+            </label>
+            <label>
+                <input type="radio" name="rating" value="3" required> 3 <br>
+            </label>
+            <label>
+                <input type="radio" name="rating" value="4" required> 4 <br>
+            </label>
+            <label>
+                <input type="radio" name="rating" value="5" required> 5 <br>
+            </label>
+        </fieldset>
+        <br>
+        <label for="feedback"> Ý kiến của bạn: </label>
+        <textarea name="feedback" rows="5" cols="40" placeholder="Nhập ý kiến tại đây"></textarea><br><br>
+        <label for="emali">Email liên hệ: </label>
+        <input type="text" id="email" name="email"><br><br>
+        <button type="summit">Gửi phản hồi</button>
+    </form>
+    <br>
+    <h4>Thanh toán đơn hàng</h4>
+    <form action="/action_page.php">
+        <label for="uname">Họ và tên: </label>
+        <input type="text" id="uname" name="uname"><br><br>
+        <label for="dchi">Địa chỉ: </label>
+        <input type="text" id="dchi" name="dchi"><br><br>
+        <label for="sdt">Số điện thoại: </label>
+        <input type="text" id="sdt" name="sdt"><br><br>
+        <label>Hình thức thanh toán: </label>
+        <select name="hthuc">
+            <option value="Momo">Momo</option>
+            <option value="Zalo pay">Zalo pay</option>
+            <option value="Thẻ tín dụng">Thẻ tín dụng</option>
+        </select><br>
+        <div><button type="thanh toan">Thanh toán</button></div>
+    </form>
+</body>
+
+</html>
